@@ -22,18 +22,19 @@ una página web utilizan plantillas escritas en HTML.
 
 https://youtu.be/AkQM7w1M-2U?si=Oq6e50yKTBdwdux9
 
+
 # Comparativa: Jekyll, Hugo y Astro
- 
-| **Característica** | **Jekyll** | **Hugo** | **Astro** |
-| :--- | :--- | :--- | :--- |
-| **Lenguaje** | Ruby | Go | JavaScript |
-| **Contenido** | Markdown | Markdown | Markdown |
-| **Instalación** | Ruby | Ninguna | Node.js |
-| **Funcionamiento** | Markdown → HTML | Markdown → HTML | Markdown + JS → HTML |
-| **Uso habitual** | Documentación | Muchas páginas | Páginas web |
-| **Ventaja** | Fácil de usar con GitHub | Muy rápido | Buen rendimiento |
-| **Inconveniente** | Lento con muchos archivos | Más limitado | Requiere configuración |
-| **GitHub Pages** | Integración directa | GitHub Actions | GitHub Actions |
+
+| Característica | Jekyll | Hugo | Astro |
+|---|---|---|---|
+| Lenguaje | Ruby | Go | JavaScript |
+| Contenido | Markdown | Markdown | Markdown |
+| Instalación | Ruby | Ninguna | Node.js |
+| Funcionamiento | Markdown → HTML | Markdown → HTML | Markdown + JS → HTML |
+| Uso habitual | Documentación | Muchas páginas | Páginas web |
+| Ventaja | Fácil de usar con GitHub | Muy rápido | Buen rendimiento |
+| Inconveniente | Lento con muchos archivos | Más limitado | Requiere configuración |
+| GitHub Pages | Integración directa | GitHub Actions | GitHub Actions |
 
 # Conclusión
 
