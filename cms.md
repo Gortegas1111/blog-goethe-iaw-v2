@@ -1,3 +1,8 @@
+---
+layout: default
+title: Sistemas de Gestión de Contenidos
+permalink: /cms/
+---
 # Sistema de Gestión de Contenidos
 
 ## **CMS**
@@ -5,7 +10,7 @@
 Es un sistema de gestión de contenidos encargada de crear, editar y administrar
 páginas web sin crearlas desde cero.
 
-![cms](imagenes/portada-cms.jpg)
+![cms](portada-cms.jpg)
 
 ## **Funcionamiento**
 
