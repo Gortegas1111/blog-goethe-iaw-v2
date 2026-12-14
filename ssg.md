@@ -1,5 +1,4 @@
 ---
-layout: default
 title: Generadores de Sitios Estáticos
 permalink: /ssg/
 ---
