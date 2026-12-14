@@ -1,3 +1,9 @@
+---
+layout: default
+title: Generadores de Sitios Estáticos
+permalink: /ssg/
+---
+
 ##  Generadores de sitios estáticos
 
 Un SSG se encarga de obtener archivos, datos y los carga en conjunto con archivos 
@@ -5,7 +11,7 @@ de HTML, CSS y JavaScript durante su compilación para generar un sitio web, est
 acompañado de la red de distribución de contenidos, para transformar los archivos en 
 una página web utilizan plantillas escritas en HTML.
 
-![ssg](imagenes\maxresdefault.jpg)
+![ssg](maxresdefault.jpg)
 
 ## ventajas 
 
