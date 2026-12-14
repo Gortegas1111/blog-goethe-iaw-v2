@@ -60,5 +60,5 @@ web
 https://youtu.be/-xoh7kAJPtI?si=ahR1OzGkBvIiPiCv
 ## Contenido sobre sitios estáticos 
 
-[Siguiente documento](ssg.md)
+[Siguiente documento]({{ '/ssg/' | relative_url }})
 
