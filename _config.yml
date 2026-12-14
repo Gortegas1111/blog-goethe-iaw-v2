@@ -1,0 +1,10 @@
+title: Blog Técnico de Goethe
+description: Blog personal de Implantación de Aplicaciones Web
+author: Goethe Antonio Ortega Simbaña
+
+theme: jekyll-theme-cayman
+
+url: "https://Gortegas1111.github.io"
+baseurl: "/blog-goethe-iaw-v2"
+
+markdown: kramdown
