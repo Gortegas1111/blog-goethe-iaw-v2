@@ -1,4 +1,7 @@
-
+---
+layout: default
+title: Inicio
+---
 # Bienvenido a mi blog técnico
 
 Hola, soy Goethe Antonio Ortega Simbaña.
