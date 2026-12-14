@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sistemas de Gestión de Contenidos
+title: CMS
 permalink: /cms/
 ---
 # Sistema de Gestión de Contenidos
